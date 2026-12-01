@@ -7,7 +7,7 @@ require (
 	github.com/k8nstantin/go-leiden v0.1.0
 	github.com/kljensen/snowball v0.10.0
 	github.com/ledongthuc/pdf v0.0.0-20250511090121-5959a4027728
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/ncruces/go-sqlite3 v0.35.6
 	github.com/neurosnap/sentences v1.1.2
 	github.com/tidwall/gjson v1.19.1
